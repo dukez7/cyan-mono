@@ -1,16 +1,14 @@
-# system24 for VS Code
+# Cyan Mono
 
-A dark color theme for VS Code based on [system24](https://github.com/refact0r/system24), the TUI-style Discord theme by refact0r. It uses the same palette as [TUI Firefox](https://github.com/dukez7/tui-firefox).
+A flat dark theme for VS Code with a cyan accent. The interface has one background color and 1px borders between areas, in the same grey and cyan palette as [TUI Firefox](https://github.com/dukez7/tui-firefox). Everything else follows VS Code's default Dark Modern theme: Dark+ syntax colors with the blue keywords changed to cyan, and the default terminal and git colors.
 
-The interface has one flat background, 1px borders between areas and a cyan accent. Everything else follows VS Code's default Dark Modern theme: Dark+ syntax colors with the blue keywords changed to cyan, and the default terminal and git colors.
-
-![system24 in VS Code, with build.py open and the terminal panel below](screenshots/editor.png)
+![Cyan Mono in VS Code, with build.py open and the terminal panel below](screenshots/editor.png)
 
 ## Install
 
-1. Download `system24-<version>.vsix` from the [latest release](https://github.com/dukez7/system24-vscode/releases/latest).
-2. In VS Code, open the Command Palette (Ctrl+Shift+P), run **Extensions: Install from VSIX...** and pick the file. From a terminal, `code --install-extension system24-<version>.vsix` does the same.
-3. Run **Preferences: Color Theme** and choose `system24`.
+1. Download `cyan-mono-<version>.vsix` from the [latest release](https://github.com/dukez7/cyan-mono/releases/latest).
+2. In VS Code, open the Command Palette (Ctrl+Shift+P), run **Extensions: Install from VSIX...** and pick the file. From a terminal, `code --install-extension cyan-mono-<version>.vsix` does the same.
+3. Run **Preferences: Color Theme** and choose `Cyan Mono`.
 
 To update, install the new `.vsix` the same way and run **Developer: Reload Window**.
 
@@ -24,14 +22,14 @@ Recent VS Code versions draw editor tabs in a rounded style that ignores a theme
 
 ```json
 "workbench.colorCustomizations": {
-  "[system24]": {
+  "[Cyan Mono]": {
     "tab.activeBorderTop": "#2ac4cc",
     "tab.unfocusedActiveBorderTop": "#2ac4cc"
   }
 }
 ```
 
-The `[system24]` key limits it to this theme.
+The `[Cyan Mono]` key limits it to this theme.
 
 ### Monospace font in the editor, terminal and chat
 
@@ -86,14 +84,14 @@ Before you use it:
 
 ## Build from source
 
-`build.py` generates `themes/system24-color-theme.json`, so make changes in the script and rebuild. You need Python 3 and Node.js.
+`build.py` generates `themes/cyan-mono-color-theme.json`, so make changes in the script and rebuild. You need Python 3 and Node.js.
 
 ```sh
 py build.py          # or python3 build.py
 npx @vscode/vsce package
 ```
 
-The script reads `vendor/vscode-dark-modern.json`, a copy of VS Code's built-in Dark Modern theme, and swaps its greys and blues for the system24 palette. The palette sits at the top of the script as OKLCH values, the same ones the Firefox theme uses. `OVERRIDES` pins the colors that need a specific value, and the asserts at the bottom check the output. `vsce package` writes `system24-<version>.vsix`.
+The script reads `vendor/vscode-dark-modern.json`, a copy of VS Code's built-in Dark Modern theme, and swaps its greys and blues for the theme's palette. The palette sits at the top of the script as OKLCH values, the same ones the Firefox theme uses. `OVERRIDES` pins the colors that need a specific value, and the asserts at the bottom check the output. `vsce package` writes `cyan-mono-<version>.vsix`.
 
 ## License
 

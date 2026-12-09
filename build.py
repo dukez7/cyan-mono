@@ -22,7 +22,7 @@ def oklch(l, c=0.0, h=0.0):
     return '#' + ''.join(f'{round(gamma(x) * 255):02x}' for x in rgb)
 
 
-# Same values as the Firefox theme's --s24-* variables
+# Same values as the TUI Firefox theme's --s24-* variables
 S = {
     'bg1': oklch(.27), 'bg2': oklch(.23), 'bg3': oklch(.19), 'bg4': oklch(.17764),
     't1': oklch(.95), 't2': oklch(.85), 't3': oklch(.75), 't4': oklch(.60), 't5': oklch(.42),
@@ -31,7 +31,7 @@ S = {
 }
 HOVER, ACTIVE = S['grey'] + '1a', S['grey'] + '33'
 
-# Dark Modern greys and blues -> system24 (UI colors only)
+# Dark Modern greys and blues -> the palette above (UI colors only)
 SWAP = {
     '#181818': 'bg4', '#1f1f1f': 'bg4', '#1e1e1e': 'bg4', '#202020': 'bg4', '#222222': 'bg4', '#252526': 'bg4',
     '#010409': 'bg4', '#313131': 'bg3', '#37373d': 'bg2', '#383a49': 'bg2', '#383b3d': 'bg2', '#3a3d41': 'bg2',
@@ -101,7 +101,7 @@ def swap(value):
     return S[name] + value[7:] if name else value
 
 
-# Dark+ keyword/tag blue -> system24 cyan
+# Dark+ keyword/tag blue -> palette cyan
 DARK_PLUS_BLUE = '#569cd6'
 
 
@@ -116,14 +116,14 @@ def build():
     colors['editor.foreground'] = src['colors']['editor.foreground']
     token_colors = [{**r, 'settings': {k: recolor(v) for k, v in r['settings'].items()}} for r in src['tokenColors']]
     theme = {
-        'name': 'system24',
+        'name': 'Cyan Mono',
         'type': 'dark',
         'semanticHighlighting': True,
         'colors': colors,
         'semanticTokenColors': src['semanticTokenColors'],
         'tokenColors': token_colors,
     }
-    out = ROOT / 'themes' / 'system24-color-theme.json'
+    out = ROOT / 'themes' / 'cyan-mono-color-theme.json'
     out.write_text(json.dumps(theme, indent=2) + '\n', encoding='utf-8', newline='\n')
     return theme
 
@@ -134,4 +134,4 @@ if __name__ == '__main__':
     assert DARK_PLUS_BLUE not in json.dumps(t).lower()
     assert not any(v.lower()[:7] in ('#0078d4', '#007acc', '#1f1f1f', '#181818') for v in t['colors'].values())
     assert t['tokenColors'] and all(v.startswith('#') and len(v) in (4, 5, 7, 9) for v in t['colors'].values())
-    print(f"themes/system24-color-theme.json: {len(t['colors'])} colors, {len(t['tokenColors'])} token rules")
+    print(f"themes/cyan-mono-color-theme.json: {len(t['colors'])} colors, {len(t['tokenColors'])} token rules")

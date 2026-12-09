@@ -1,13 +1,13 @@
 {
-  "name": "system24",
-  "displayName": "system24",
-  "description": "TUI-style dark theme: system24 greys and cyan on top of VS Code Dark Modern.",
-  "version": "0.3.2",
+  "name": "cyan-mono",
+  "displayName": "Cyan Mono",
+  "description": "Flat dark theme with a cyan accent, built on VS Code Dark Modern.",
+  "version": "0.4.0",
   "publisher": "dukez7",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/dukez7/system24-vscode"
+    "url": "https://github.com/dukez7/cyan-mono"
   },
   "engines": {
     "vscode": "^1.70.0"
@@ -18,16 +18,17 @@
   "keywords": [
     "theme",
     "dark",
-    "system24",
+    "cyan",
+    "mono",
     "tui",
     "dark-modern"
   ],
   "contributes": {
     "themes": [
       {
-        "label": "system24",
+        "label": "Cyan Mono",
         "uiTheme": "vs-dark",
-        "path": "./themes/system24-color-theme.json"
+        "path": "./themes/cyan-mono-color-theme.json"
       }
     ]
   }

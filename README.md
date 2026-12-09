@@ -6,11 +6,9 @@ A flat dark theme for VS Code with a cyan accent. The interface has one backgrou
 
 ## Install
 
-1. Download `cyan-mono-<version>.vsix` from the [latest release](https://github.com/dukez7/cyan-mono/releases/latest).
-2. In VS Code, open the Command Palette (Ctrl+Shift+P), run **Extensions: Install from VSIX...** and pick the file. From a terminal, `code --install-extension cyan-mono-<version>.vsix` does the same.
-3. Run **Preferences: Color Theme** and choose `Cyan Mono`.
+Search for `Cyan Mono` in the Extensions view and install it, or run `code --install-extension dukez7.cyan-mono`. Then run **Preferences: Color Theme** and choose `Cyan Mono`. VS Code updates it like any other Marketplace extension. The listing is on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=dukez7.cyan-mono).
 
-To update, install the new `.vsix` the same way and run **Developer: Reload Window**.
+Each [release](https://github.com/dukez7/cyan-mono/releases/latest) also has a `cyan-mono-<version>.vsix` file. To install it, run **Extensions: Install from VSIX...** from the Command Palette (Ctrl+Shift+P) and pick the file.
 
 ## Recommended settings
 

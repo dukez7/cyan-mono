@@ -4,3 +4,5 @@ vendor/vscode-dark-modern.json
 .gitignore
 CLAUDE.md
 screenshots/**
+images/icon.svg
+__pycache__/**

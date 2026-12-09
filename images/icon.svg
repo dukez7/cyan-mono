@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><rect width="128" height="128" fill="#111"/>
+<rect x="14" y="22" width="100" height="92" fill="none" stroke="#2ac4cc" stroke-width="4"/>
+<rect x="24" y="14" width="44" height="16" fill="#111"/>
+<text x="27" y="27" font-family="IBM Plex Mono,Consolas,monospace" font-size="16" font-weight="600" fill="#2ac4cc">cyan</text>
+<rect x="30" y="48" width="50" height="6" fill="#eee"/><rect x="30" y="64" width="32" height="6" fill="#808080"/>
+<rect x="30" y="80" width="60" height="6" fill="#808080"/><rect x="30" y="94" width="10" height="12" fill="#2ac4cc"/></svg>

@@ -22,7 +22,6 @@ def oklch(l, c=0.0, h=0.0):
     return '#' + ''.join(f'{round(gamma(x) * 255):02x}' for x in rgb)
 
 
-# Same values as the TUI Firefox theme's --s24-* variables
 S = {
     'bg1': oklch(.27), 'bg2': oklch(.23), 'bg3': oklch(.19), 'bg4': oklch(.17764),
     't1': oklch(.95), 't2': oklch(.85), 't3': oklch(.75), 't4': oklch(.60), 't5': oklch(.42),

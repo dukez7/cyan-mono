@@ -1,0 +1,34 @@
+{
+  "name": "system24",
+  "displayName": "system24",
+  "description": "TUI-style dark theme: system24 greys and cyan on top of VS Code Dark Modern.",
+  "version": "0.3.2",
+  "publisher": "dukez7",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dukez7/system24-vscode"
+  },
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "system24",
+    "tui",
+    "dark-modern"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "system24",
+        "uiTheme": "vs-dark",
+        "path": "./themes/system24-color-theme.json"
+      }
+    ]
+  }
+}

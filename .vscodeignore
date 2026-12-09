@@ -3,3 +3,4 @@ vendor/vscode-dark-modern.json
 *.vsix
 .gitignore
 CLAUDE.md
+screenshots/**

@@ -4,6 +4,8 @@ A dark color theme for VS Code based on [system24](https://github.com/refact0r/s
 
 The interface has one flat background, 1px borders between areas and a cyan accent. Everything else follows VS Code's default Dark Modern theme: Dark+ syntax colors with the blue keywords changed to cyan, and the default terminal and git colors.
 
+![system24 in VS Code, with build.py open and the terminal panel below](screenshots/editor.png)
+
 ## Install
 
 1. Download `system24-<version>.vsix` from the [latest release](https://github.com/dukez7/system24-vscode/releases/latest).

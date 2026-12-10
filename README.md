@@ -47,9 +47,9 @@ A color theme can't change fonts. Install [IBM Plex Mono](https://github.com/IBM
 
 `chat.fontFamily` applies to chat views such as Copilot Chat and the Claude Code extension.
 
-## Optional: monospace UI and panel tab line
+## Optional: monospace UI, tab line and side bar border
 
-VS Code has no setting for the font of the sidebar, tabs, menus and status bar. Its rounded panel tabs (Problems, Output, Terminal...) also hide the marker on the active tab. The [Custom UI Style](https://marketplace.visualstudio.com/items?itemName=subframe7536.custom-ui-style) extension fixes both by injecting CSS into VS Code.
+VS Code has no setting for the font of the sidebar, tabs, menus and status bar. Its rounded tabs in the panel (Problems, Output, Terminal...) and the secondary side bar (Chat and other views) hide the marker on the active tab. The secondary side bar also has no border on the side next to the editor. The [Custom UI Style](https://marketplace.visualstudio.com/items?itemName=subframe7536.custom-ui-style) extension fixes these by injecting CSS into VS Code.
 
 1. Install Custom UI Style.
 2. Add to your settings:
@@ -57,10 +57,10 @@ VS Code has no setting for the font of the sidebar, tabs, menus and status bar. 
 ```json
 "custom-ui-style.font.sansSerif": "'IBM Plex Mono', Consolas, monospace",
 "custom-ui-style.stylesheet": {
-  ".part.panel .composite-bar .action-item.checked": {
+  ".part.panel .composite-bar .action-item.checked, .part.auxiliarybar .composite-bar .action-item.checked": {
     "position": "relative"
   },
-  ".part.panel .composite-bar .action-item.checked::after": {
+  ".part.panel .composite-bar .action-item.checked::after, .part.auxiliarybar .composite-bar .action-item.checked::after": {
     "content": "''",
     "position": "absolute",
     "display": "block !important",
@@ -74,6 +74,10 @@ VS Code has no setting for the font of the sidebar, tabs, menus and status bar. 
     "background-color": "var(--vscode-panelTitle-activeBorder) !important",
     "z-index": "10",
     "pointer-events": "none"
+  },
+  ".monaco-workbench .part.auxiliarybar": {
+    "--modern-ui-floating-card-left-border-color": "var(--vscode-sideBar-border) !important",
+    "--modern-ui-floating-card-seam-left-color": "var(--vscode-sideBar-border) !important"
   }
 }
 ```

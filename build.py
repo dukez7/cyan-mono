@@ -44,12 +44,13 @@ SWAP = {
 
 OVERRIDES = {
     **{k: S['bg1'] for k in (
-        'sideBar.border', 'activityBar.border', 'titleBar.border', 'statusBar.border', 'panel.border',
+        'activityBar.border', 'titleBar.border', 'statusBar.border', 'panel.border',
         'editorGroupHeader.tabsBorder', 'editorGroupHeader.border', 'tab.border', 'editorGroup.border',
         'sideBarSectionHeader.border', 'editorWidget.border', 'widget.border', 'menu.border',
         'notifications.border', 'notificationCenter.border', 'notificationToast.border',
         'input.border', 'dropdown.border', 'checkbox.border', 'button.border', 'panelSection.border',
         'editor.lineHighlightBorder', 'sideBarStickyScroll.border', 'editorStickyScroll.border')},
+    'sideBar.border': S['t5'],
     'focusBorder': S['c2'], 'contrastActiveBorder': '#00000000', 'contrastBorder': '#00000000',
     'foreground': S['t3'], 'descriptionForeground': S['t4'], 'icon.foreground': S['t3'],
     'activityBar.foreground': S['t1'], 'activityBar.inactiveForeground': S['t5'],

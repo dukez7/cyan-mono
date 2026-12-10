@@ -49,7 +49,7 @@ A color theme can't change fonts. Install [IBM Plex Mono](https://github.com/IBM
 
 ## Optional: monospace UI, tab line and side bar border
 
-VS Code has no setting for the font of the sidebar, tabs, menus and status bar. Its rounded tabs in the panel (Problems, Output, Terminal...) and the secondary side bar (Chat and other views) hide the marker on the active tab. The secondary side bar also has no border on the side next to the editor. The [Custom UI Style](https://marketplace.visualstudio.com/items?itemName=subframe7536.custom-ui-style) extension fixes these by injecting CSS into VS Code.
+VS Code has no setting for the font of the sidebar, tabs, menus and status bar. Its rounded tabs in the panel (Problems, Output, Terminal...) and the secondary side bar (Chat and other views) hide the marker on the active tab. Neither side bar has a border on the side next to the editor. The [Custom UI Style](https://marketplace.visualstudio.com/items?itemName=subframe7536.custom-ui-style) extension fixes these by injecting CSS into VS Code.
 
 1. Install Custom UI Style.
 2. Add to your settings:
@@ -78,6 +78,10 @@ VS Code has no setting for the font of the sidebar, tabs, menus and status bar. 
   ".monaco-workbench .part.auxiliarybar": {
     "--modern-ui-floating-card-left-border-color": "var(--vscode-sideBar-border) !important",
     "--modern-ui-floating-card-seam-left-color": "var(--vscode-sideBar-border) !important"
+  },
+  ".monaco-workbench .part.sidebar": {
+    "--modern-ui-floating-card-right-border-color": "var(--vscode-sideBar-border) !important",
+    "--modern-ui-floating-card-seam-right-color": "var(--vscode-sideBar-border) !important"
   }
 }
 ```

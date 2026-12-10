@@ -2,7 +2,7 @@
   "name": "cyan-mono",
   "displayName": "Cyan Mono",
   "description": "Flat dark theme with a cyan accent, built on VS Code Dark Modern.",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "publisher": "dukez7",
   "icon": "images/icon.png",
   "license": "MIT",

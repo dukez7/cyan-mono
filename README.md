@@ -1,4 +1,10 @@
+<p align="center"><img src="images/icon.png" alt="Cyan Mono icon" width="128"></p>
+
 # Cyan Mono
+
+[![Release](https://img.shields.io/github/v/release/dukez7/cyan-mono)](https://github.com/dukez7/cyan-mono/releases/latest)
+[![Downloads](https://vsmarketplacebadges.dev/downloads-short/dukez7.cyan-mono.svg)](https://marketplace.visualstudio.com/items?itemName=dukez7.cyan-mono)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A flat dark theme for VS Code with a cyan accent. The interface has one background color and 1px borders between areas, in the same grey and cyan palette as [TUI Firefox](https://github.com/dukez7/tui-firefox). Everything else follows VS Code's default Dark Modern theme: Dark+ syntax colors with the blue keywords changed to cyan, and the default terminal and git colors.
 
